@@ -1,0 +1,11 @@
+{
+  "name": "FixMyCity",
+  "description": "A full-stack civic issue reporting web app that lets citizens photograph city problems, have them analyzed by Gemini AI, auto-route to correct departments, and track resolution on a live map.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
